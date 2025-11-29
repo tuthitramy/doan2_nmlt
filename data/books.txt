@@ -1,0 +1,5 @@
+1;De Men Phien Luu Ki;To Hoai;NXB Kim Dong;2020;Thieu Nhi;150000;10
+2;Nhung Nguoi Khon Kho;Victor Hugo;NXB Van hoc;2019;Tieu thuyet;200000;8
+3;Toi Thay Hoa Vang Tren Co Xanh;Nguyen Nhat Anh;NXB Tre;2019;Van hoc;180000;12
+4;Truyen Kieu;Nguyen Du;NXB Giao Duc;2022;Van hoc;120000;15
+5;Tam Ly Hoc Toi Pham;Stanton E.Samenow;NXB Lao Dong;2020;Tam ly hoc;250000;6

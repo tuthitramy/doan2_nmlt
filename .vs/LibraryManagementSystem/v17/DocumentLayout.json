@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\reader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\reader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\Makefile||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Makefile||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\LibraryManagementSystem.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\borrow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\borrow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\include\\library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:include\\library.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\mockdata.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\mockdata.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{12345678-1234-5678-9ABC-123456789ABC}|LibraryManagementSystem.vcxproj|solutionrelative:src\\statistics.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LibraryManagementSystem\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "book.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\book.cpp",
+              "RelativeDocumentMoniker": "src\\book.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\book.cpp",
+              "RelativeToolTip": "src\\book.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:04:44.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "library.h",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\include\\library.h",
+              "RelativeDocumentMoniker": "include\\library.h",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\include\\library.h",
+              "RelativeToolTip": "include\\library.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-06T11:04:30.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "mockdata.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\mockdata.cpp",
+              "RelativeDocumentMoniker": "src\\mockdata.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\mockdata.cpp",
+              "RelativeToolTip": "src\\mockdata.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:04:03.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "statistics.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\statistics.cpp",
+              "RelativeDocumentMoniker": "src\\statistics.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\statistics.cpp",
+              "RelativeToolTip": "src\\statistics.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:03:56.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "reader.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\reader.cpp",
+              "RelativeDocumentMoniker": "src\\reader.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\reader.cpp",
+              "RelativeToolTip": "src\\reader.cpp",
+              "ViewState": "AgIAAKoBAAAAAAAAAIAwwLwBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:03:14.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "menu.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\menu.cpp",
+              "RelativeDocumentMoniker": "src\\menu.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\menu.cpp",
+              "RelativeToolTip": "src\\menu.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:03:06.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "borrow.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\borrow.cpp",
+              "RelativeDocumentMoniker": "src\\borrow.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\borrow.cpp",
+              "RelativeToolTip": "src\\borrow.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAIAwwCUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T11:02:51.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T14:54:31.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\LibraryManagementSystem\\README.md",
+              "RelativeDocumentMoniker": "..\\..\\LibraryManagementSystem\\README.md",
+              "ToolTip": "D:\\LibraryManagementSystem\\README.md",
+              "RelativeToolTip": "..\\..\\LibraryManagementSystem\\README.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-04T14:52:05.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Makefile",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\Makefile",
+              "RelativeDocumentMoniker": "Makefile",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\Makefile",
+              "RelativeToolTip": "Makefile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-04T14:52:05.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryManagementSystem.vcxproj.user",
+              "DocumentMoniker": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\LibraryManagementSystem.vcxproj.user",
+              "RelativeDocumentMoniker": "LibraryManagementSystem.vcxproj.user",
+              "ToolTip": "D:\\TuThiTraMy_25880036\\LibraryManagementSystem\\LibraryManagementSystem.vcxproj.user",
+              "RelativeToolTip": "LibraryManagementSystem.vcxproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-11-04T14:52:05.485Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

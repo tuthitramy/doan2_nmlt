@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\book.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\menu.cpp" />
+    <ClCompile Include="src\mockdata.cpp" />
+    <ClCompile Include="src\reader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\library.h" />
+  </ItemGroup>
+</Project>
